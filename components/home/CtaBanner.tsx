@@ -36,6 +36,15 @@ export default function CtaBanner() {
           >
             View All Listings
           </Link>
+          <a
+            href="https://calendly.com/drjanduffy/buyer-consultation-30-min?hide_gdpr_banner=1&utm_source=centennialhillshomesforsale.com&utm_medium=website&utm_content=home"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-w-[200px] items-center justify-center rounded-xl border border-white/40 px-6 py-3.5 font-semibold text-white no-underline hover:bg-white/10"
+          >
+            Book a Centennial Hills buyer consultation
+            <span className="sr-only"> (opens Calendly in a new tab)</span>
+          </a>
         </div>
       </div>
     </section>
