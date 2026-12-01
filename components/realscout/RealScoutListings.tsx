@@ -5,10 +5,13 @@ import {
   realScoutListingsUrl,
 } from "@/lib/realscout";
 import RealScoutScript from "@/components/realscout/RealScoutScript";
-import { agentInfo } from "@/lib/site-config";
+import { agentInfo, siteConfig } from "@/lib/site-config";
+import { BUYER_CONSULT_LABEL, calendlyUrl } from "@/lib/calendly";
 
 export default function RealScoutListings() {
   const realScoutHomeSearchUrl = realScoutListingsUrl();
+  const zipLabel = siteConfig.zipCodes.join(", ");
+  const consultHref = calendlyUrl("buyer-consultation-30-min", "listings-footer");
 
   return (
     <section className="py-16 md:py-24 bg-ivory" id="featured-listings">
@@ -23,7 +26,7 @@ export default function RealScoutListings() {
               Featured Centennial Hills Homes for Sale
             </h2>
             <p className="text-stone-600 text-lg">
-              Live MLS listings in northwest Las Vegas — ZIP codes 89138, 89144, and 89135
+              Live MLS listings in Centennial Hills — ZIP codes {zipLabel}
             </p>
           </div>
           <Button asChild variant="outline" className="mt-4 md:mt-0 border-terracotta text-ink">
@@ -44,11 +47,21 @@ export default function RealScoutListings() {
         />
 
         <p className="mt-8 text-center text-slate-600">
-          Need a specific street in 89144, 89138, or 89135? Call{" "}
+          Need a specific street in {zipLabel}? Call{" "}
           <a href={agentInfo.phoneTel} className="font-semibold text-terracotta hover:underline">
             {agentInfo.phone}
           </a>{" "}
-          for same-day showings, or{" "}
+          for same-day showings,{" "}
+          <a
+            href={consultHref}
+            className="font-semibold text-terracotta hover:underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {BUYER_CONSULT_LABEL}
+            <span className="sr-only"> (opens Calendly in a new tab)</span>
+          </a>
+          , or{" "}
           <a
             href={realScoutHomeSearchUrl}
             className="font-semibold text-terracotta hover:underline"

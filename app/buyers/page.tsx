@@ -18,6 +18,8 @@ import {
   ArrowRight,
 } from "lucide-react";
 import type { Metadata } from "next";
+import { agentInfo } from "@/lib/site-config";
+import { BUYER_CONSULT_LABEL, calendlyUrl } from "@/lib/calendly";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/buyers" },
@@ -116,6 +118,24 @@ export default function BuyersPage() {
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Free Buyer Representation</span>
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Full MLS Access</span>
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Expert Negotiation</span>
+            </div>
+            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+              <a
+                href={calendlyUrl("buyer-consultation-30-min", "buyers")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-w-[240px] items-center justify-center rounded-xl bg-blue-700 px-6 py-3.5 font-semibold text-white no-underline hover:bg-blue-800"
+              >
+                {BUYER_CONSULT_LABEL}
+                <span className="sr-only"> (opens Calendly in a new tab)</span>
+              </a>
+              <a
+                href={agentInfo.phoneTel}
+                className="inline-flex min-w-[200px] items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3.5 font-semibold text-slate-900 no-underline hover:border-blue-600 hover:text-blue-700"
+              >
+                <Phone className="h-4 w-4" aria-hidden />
+                Call {agentInfo.phone}
+              </a>
             </div>
           </div>
 

@@ -14,9 +14,10 @@ Hyperlocal buyer-angle site for Centennial Hills, Las Vegas (`centennialhillshom
 - Do not invent prices, sales counts, ratings, or “500+” style claims without a dated public source
 
 ## Calendly → FUB
-- Plain links preferred: `https://calendly.com/drjanduffy/<event>?utm_source=centennialshillshomes.com&utm_medium=website&utm_content=<placement>`
-- **FUB worker maps `utm_source=centennialshillshomes.com`** (repo name). Domain form `centennialhillshomesforsale.com` is not the mapped key unless the worker is updated.
-- Buyer event: `buyer-consultation-30-min`. Seller: `listing-consultation`. Homepage CTA lives in `components/home/CtaBanner.tsx`.
+- Use `lib/calendly.ts` (`calendlyUrl`) for every new booking link — keeps `utm_source=centennialshillshomes.com` (FUB worker map).
+- Plain links preferred (no Calendly script/embed on CSP-sensitive placements).
+- Buyer event: `buyer-consultation-30-min`. Seller: `listing-consultation`.
+- Homepage: `CtaBanner` + `BuyerConsultStrip` after MLS (`home-after-listings`).
 
 ## `public/llms.txt`
 - Served as static `text/plain` at `/llms.txt` (no middleware rewrite)

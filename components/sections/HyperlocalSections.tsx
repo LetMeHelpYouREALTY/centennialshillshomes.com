@@ -6,6 +6,7 @@ import SchemaScript from "@/components/SchemaScript";
 import { generateFAQSchema } from "@/lib/schema";
 import { AGENT_HEADING, agentHeadingLine, includesAgentName } from "@/lib/heading-copy";
 import AgentPortrait from "@/components/AgentPortrait";
+import { BUYER_CONSULT_LABEL, calendlyUrl } from "@/lib/calendly";
 
 type SectionShellProps = {
   id?: string;
@@ -205,11 +206,20 @@ export function LocalBusinessCtaBar() {
             >
               View Google Reviews
             </Link>
+            <a
+              href={calendlyUrl("buyer-consultation-30-min", "local-business-cta")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-lg bg-white text-slate-900 px-6 py-4 font-semibold hover:bg-slate-100 transition-colors no-underline"
+            >
+              {BUYER_CONSULT_LABEL}
+              <span className="sr-only"> (opens Calendly in a new tab)</span>
+            </a>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-white text-slate-900 px-6 py-4 font-semibold hover:bg-slate-100 transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-white/30 px-6 py-4 font-semibold hover:bg-white/10 transition-colors"
             >
-              Schedule Consultation
+              Contact form
             </Link>
           </div>
         </div>
