@@ -14,7 +14,8 @@ Hyperlocal buyer-angle site for Centennial Hills, Las Vegas (`centennialhillshom
 - Do not invent prices, sales counts, ratings, or “500+” style claims without a dated public source
 
 ## Calendly → FUB
-- Use `lib/calendly.ts` (`calendlyUrl`) for every new booking link — keeps `utm_source=centennialshillshomes.com` (FUB worker map).
+- Use `lib/calendly.ts` (`calendlyUrl`) for every new booking link — it sets `utm_source=centennialhillshomesforsale.com`.
+- **`utm_source` is the site's domain, not the repo name.** The `calendly-fub-worker` sets the FUB lead source to `Calendly - <utm_source>` with no repo-to-domain map, so the repo name would label leads with `centennialshillshomes.com`, which has no DNS.
 - Plain links preferred (no Calendly script/embed on CSP-sensitive placements).
 - Buyer event: `buyer-consultation-30-min`. Seller: `listing-consultation`.
 - Homepage: `CtaBanner` + `BuyerConsultStrip` after MLS (`home-after-listings`).
