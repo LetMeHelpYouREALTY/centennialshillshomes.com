@@ -149,11 +149,10 @@ export function generateRealEstateAgentSchema() {
     knowsAbout: [
       "Centennial Hills real estate",
       "Northwest Las Vegas homes",
-      "ZIP codes 89135, 89138, 89144",
+      "ZIP codes 89131, 89143, 89149",
       "Red Rock Country Club",
       "Summerlin West",
       "The Ridges",
-      "Luxury homes Las Vegas",
       "California equity buyers",
     ],
     slogan: "Centennial Hills & northwest Las Vegas homes — Dr. Jan Duffy, REALTOR®",

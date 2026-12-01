@@ -130,7 +130,7 @@ const faqCategories = [
     faqs: [
       {
         q: "What is Dr. Jan Duffy's experience?",
-        a: "Dr. Jan has been licensed since 2008 · 35 years in Las Vegas, backed by $127M+ in Dr. Duffy Group career sales and 500+ satisfied clients. She specializes in residential, luxury, investment, and relocation services throughout Southern Nevada.",
+        a: "Dr. Jan has been licensed since 2008 with Berkshire Hathaway HomeServices Nevada Properties (S.0197614.LLC). She focuses on residential, investment, and relocation services in Centennial Hills and northwest Las Vegas.",
       },
       {
         q: "How do I contact Dr. Jan Duffy?",

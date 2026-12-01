@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about" },
   title: "About Dr. Jan Duffy",
   description:
-    "Meet Dr. Jan Duffy, your trusted Centennial Hills Real Estate agent, licensed since 2008 · 35 years in Las Vegas. $127M+ in transactions, Henderson & Summerlin specialist. Call (702) 903-1952.",
+    "Meet Dr. Jan Duffy, your trusted Centennial Hills Real Estate agent, licensed since 2008 · 35 years in Las Vegas. Centennial Hills and northwest Las Vegas specialist. Call (702) 903-1952.",
   keywords: [
     "Dr. Jan Duffy",
     "Centennial Hills Real Estate agent",
@@ -234,12 +234,12 @@ export default function AboutPage() {
                     <div className="text-sm text-slate-600">Serving Las Vegas</div>
                   </div>
                   <div className="bg-blue-50 rounded-lg p-6 text-center">
-                    <div className="text-3xl font-bold text-blue-600 mb-1">$127M+</div>
-                    <div className="text-sm text-slate-600">Team Career Sales</div>
+                    <div className="text-3xl font-bold text-blue-600 mb-1">BHHS Nevada</div>
+                    <div className="text-sm text-slate-600">Brokerage</div>
                   </div>
                   <div className="bg-blue-50 rounded-lg p-6 text-center">
-                    <div className="text-3xl font-bold text-blue-600 mb-1">500+</div>
-                    <div className="text-sm text-slate-600">Team Sales</div>
+                    <div className="text-3xl font-bold text-blue-600 mb-1">S.0197614.LLC</div>
+                    <div className="text-sm text-slate-600">Nevada license</div>
                   </div>
                   <div className="bg-blue-50 rounded-lg p-6 text-center">
                     <div className="text-3xl font-bold text-blue-600 mb-1">5.0★</div>

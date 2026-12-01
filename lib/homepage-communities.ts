@@ -43,9 +43,9 @@ export const homepageCommunities: HomepageCommunity[] = [
     name: "Centennial Hills",
     slug: "centennial-hills",
     href: "/neighborhoods/centennial-hills",
-    description: "The hub of northwest Las Vegas living near 89144, 89138, and 89135",
+    description: "The hub of northwest Las Vegas living in 89131, 89143, and 89149",
     image: siteImages.communities.centennialHills,
-    zipHint: "89144",
+    zipHint: "89131 · 89143 · 89149",
   },
   {
     name: "Lone Mountain",

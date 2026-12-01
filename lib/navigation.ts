@@ -1,6 +1,6 @@
 /**
  * Central navigation — single source for Navbar, Footer, and sitemap helpers.
- * Hyperlocal anchor text targets Centennial Hills ZIPs 89135, 89138, 89144.
+ * Hyperlocal anchor text targets Centennial Hills ZIPs 89131, 89143, 89149.
  */
 
 export type NavLink = {
@@ -39,7 +39,7 @@ export const buyerNav: NavGroup = {
     {
       href: "/buy-home-centennial-hills",
       label: "Buy in Centennial Hills",
-      description: "Homes for sale in ZIP 89144, 89138, 89135",
+      description: "Homes for sale in ZIP 89131, 89143, 89149",
     },
     {
       href: "/buyers/first-time-buyers",

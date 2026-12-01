@@ -21,9 +21,9 @@ export const metadata: Metadata = buildPageMetadata({
   path: "/",
   keywords: [
     "Centennial Hills homes for sale",
-    "89138 homes",
-    "89144 real estate",
-    "89135 Las Vegas",
+    "89131 homes",
+    "89143 real estate",
+    "89149 Las Vegas",
     "Dr. Jan Duffy",
     "northwest Las Vegas REALTOR",
     "Summerlin West",
@@ -52,7 +52,7 @@ export default function Home() {
         <FAQSection
           faqs={homeFaqs}
           title="Centennial Hills Real Estate FAQ"
-          subtitle="Direct answers for buyers and sellers in ZIP codes 89135, 89138, and 89144"
+          subtitle="Direct answers for buyers and sellers in ZIP codes 89131, 89143, and 89149"
         />
         <GoogleMapEmbed />
         <CtaBanner />

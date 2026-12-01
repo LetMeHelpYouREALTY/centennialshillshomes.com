@@ -36,7 +36,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     heroSubtitle: "Schedule quickly — including evenings and weekends for executive clients",
     image: siteImages.services.sameDayShowings,
     body: [
-      "Qualified buyers can schedule same-day showings in ZIP codes 89135, 89138, and 89144 and surrounding luxury communities.",
+      "Qualified buyers can schedule same-day showings in ZIP codes 89131, 89143, and 89149 and surrounding northwest Las Vegas communities.",
       "Dr. Jan Duffy coordinates efficient tours so you can act quickly in a competitive northwest Las Vegas market.",
     ],
   },

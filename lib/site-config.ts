@@ -12,8 +12,10 @@ export const siteConfig = {
   shortName: "Centennial Hills Homes",
   url: "https://www.centennialhillshomesforsale.com",
   description:
-    "Centennial Hills homes for sale in Las Vegas NV (89135, 89138, 89144). Dr. Jan Duffy, REALTOR® — 1490 Center Crossing Rd. Call (702) 903-1952.",
-  zipCodes: ["89135", "89138", "89144"],
+    "Centennial Hills homes for sale in Las Vegas NV (89131, 89143, 89149). Dr. Jan Duffy, REALTOR® — 1490 Center Crossing Rd. Call (702) 903-1952.",
+  // Primary Centennial Hills ZIPs (northwest City of Las Vegas). Office NAP stays 89144.
+  // Sources: Flores Group Centennial Hills guide (updated 2026-09-28); drjanetduffy.com Centennial Hills page.
+  zipCodes: ["89131", "89143", "89149"],
   priceRange: "$400K-$750K",
   realScoutAgentId: "QWdlbnQtMjI1MDUw",
   realScoutListingsUrl: "https://drjanduffy.realscout.com/",
@@ -113,8 +115,6 @@ export const gbpReviews = {
 
 export const agentStats = {
   servingSince: 2008,
-  transactionsClosed: 500,
-  volumeClosed: "$127M+",
   averageRating: gbpReviews.ratingValue,
   reviewCount: gbpReviews.reviewCount,
 };
@@ -122,9 +122,9 @@ export const agentStats = {
 export const valuePropositions = {
   main: "Northwest Las Vegas expertise for buyers and sellers in Centennial Hills — same-day showings, current comps, and a clear next step.",
   trust:
-    "Dr. Jan Duffy focuses on Centennial Hills and adjacent communities (89135, 89138, 89144) with same-day showings, complimentary market analysis, and executive-level service.",
+    "Dr. Jan Duffy focuses on Centennial Hills (89131, 89143, 89149) and nearby northwest Las Vegas communities with same-day showings, complimentary market analysis, and clear next steps.",
   expertise:
-    "Las Vegas REALTOR® serving luxury and move-up buyers and sellers in Red Rock Country Club, The Ridges, Summerlin West, Lone Mountain, and North Las Vegas.",
+    "Las Vegas REALTOR® serving move-up buyers and sellers in Centennial Hills, Red Rock Country Club, The Ridges, Summerlin West, Lone Mountain, and North Las Vegas.",
 };
 
 /** Primary neighborhoods for this hyperlocal site */
@@ -134,7 +134,7 @@ export const neighborhoods = [
     slug: "centennial-hills",
     description:
       "Northwest Las Vegas with newer homes, parks, and mountain access",
-    highlights: ["89144", "Newer construction", "Parks", "Shopping"],
+    highlights: ["89131", "89143", "89149", "Parks"],
     image: siteImages.communities.centennialHills,
   },
   {
@@ -287,12 +287,12 @@ export const homeFaqs: FaqItem[] = [
   {
     question: "What areas does Dr. Jan Duffy serve in Las Vegas?",
     answer:
-      "Dr. Jan Duffy specializes in Centennial Hills and northwest Las Vegas, including ZIP codes 89135, 89138, and 89144, plus Red Rock Country Club, The Ridges, Summerlin West, Lone Mountain, and North Las Vegas.",
+      "Dr. Jan Duffy specializes in Centennial Hills and northwest Las Vegas, including ZIP codes 89131, 89143, and 89149, plus nearby Red Rock Country Club, The Ridges, Summerlin West, Lone Mountain, and North Las Vegas.",
   },
   {
     question: "What price range does Dr. Jan Duffy specialize in?",
     answer:
-      "Her focus is luxury and move-up homes roughly $400K–$750K in Centennial Hills and adjacent northwest Las Vegas communities, with experience across a wider range for buyers and sellers.",
+      "Her focus is move-up homes roughly $400K–$750K in Centennial Hills and adjacent northwest Las Vegas communities, with experience across a wider range for buyers and sellers.",
   },
   {
     question: "How quickly can Dr. Jan Duffy schedule property showings?",
@@ -305,7 +305,7 @@ export const homeFaqs: FaqItem[] = [
       "Yes. Complimentary market analysis is available for buyers and sellers, including comparable sales, pricing strategy, and neighborhood trends for Centennial Hills.",
   },
   {
-    question: "What luxury communities does Dr. Jan Duffy serve near Centennial Hills?",
+    question: "What communities does Dr. Jan Duffy serve near Centennial Hills?",
     answer:
       "Red Rock Country Club, The Ridges, Summerlin West, Centennial Hills, Lone Mountain, and North Las Vegas — with deep knowledge of golf-course, guard-gated, and new-build neighborhoods.",
   },

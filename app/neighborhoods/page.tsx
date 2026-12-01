@@ -19,9 +19,9 @@ export const metadata: Metadata = buildPageMetadata({
     "northwest Las Vegas communities",
     "Red Rock Country Club homes",
     "Summerlin West real estate",
-    "89144 homes",
-    "89138 homes",
-    "89135 homes",
+    "89131 homes",
+    "89143 homes",
+    "89149 homes",
   ],
 });
 
@@ -58,7 +58,7 @@ export default function NeighborhoodsPage() {
       <section className="py-8 bg-blue-50 border-b border-blue-100">
         <div className="container mx-auto px-4 max-w-6xl">
           <h2 className="text-lg font-bold text-slate-900 mb-4 text-center">
-            Centennial Hills Homes by ZIP: 89144, 89138, 89135
+            Centennial Hills ZIPs {siteConfig.zipCodes.join(", ")} · nearby corridor pages
           </h2>
           <div className="flex flex-wrap justify-center gap-3">
             {zipNav.links.map((z) => (

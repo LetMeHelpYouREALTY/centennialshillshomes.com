@@ -1,74 +1,34 @@
-# Centennial Hills Homes - Agent Instructions
+# Centennial Hills Homes — Agent Instructions
 
 ## Project Overview
-This is a real estate website focused on Centennial Hills, Las Vegas area. The site showcases properties, provides market insights, and helps buyers and sellers navigate the local real estate market.
+Hyperlocal buyer-angle site for Centennial Hills, Las Vegas (`centennialhillshomesforsale.com`). Repo: `centennialshillshomes.com`. Agent: Dr. Jan Duffy (never “Janet”), BHHS Nevada Properties, license S.0197614.LLC. CTA phone: **(702) 903-1952**. Office NAP: 1490 Center Crossing Rd, Las Vegas, NV **89144** (office ZIP; not a Centennial Hills ZIP).
 
-## Technology Stack
-- Qwik with TypeScript
-- Tailwind CSS for styling
-- Vite for build tooling
-- Vercel Edge Runtime for deployment
+## Stack (trust `package.json`)
+- **Next.js 15.5 App Router** + TypeScript + Tailwind
+- Deploy: push to `main` (Vercel project `prj_TLwp1GexGoCXJHUhc0HdMk4WyOrM` owns the custom domain)
+- Ignore legacy Qwik tree under `src/` (not routed). Prefer `app/`, `components/`, `lib/`, `public/`.
 
-## Key Areas of Focus
+## Geography
+- Primary Centennial Hills ZIPs: **89131, 89143, 89149** (`siteConfig.zipCodes`)
+- Nearby corridor ZIP pages (`/zip-89135|89138|89144-homes-for-sale`) are Summerlin / west-corridor pages — do not label them as Centennial Hills core
+- Do not invent prices, sales counts, ratings, or “500+” style claims without a dated public source
 
-### Real Estate Domain
-- Properties in Centennial Hills (zip codes: 89135, 89138, 89144)
-- Las Vegas area real estate market
-- Luxury homes and new construction
-- Property search and filtering
-- Market analysis and insights
+## Calendly → FUB
+- Plain links preferred: `https://calendly.com/drjanduffy/<event>?utm_source=centennialshillshomes.com&utm_medium=website&utm_content=<placement>`
+- **FUB worker maps `utm_source=centennialshillshomes.com`** (repo name). Domain form `centennialhillshomesforsale.com` is not the mapped key unless the worker is updated.
+- Buyer event: `buyer-consultation-30-min`. Seller: `listing-consultation`. Homepage CTA lives in `components/home/CtaBanner.tsx`.
 
-### Technical Standards
-- Use TypeScript for all new code
-- Follow Qwik component patterns with `component$()`
-- Implement proper error handling
-- Optimize for Core Web Vitals
-- Ensure accessibility compliance
+## `public/llms.txt`
+- Served as static `text/plain` at `/llms.txt` (no middleware rewrite)
+- After any redirect or route rename, update the URL list and curl each URL for HTTP 200
+- No unsourced prices, counts, or ZIP dumps in the summary
 
-### SEO Requirements
-- Location-based keyword optimization
-- Structured data for properties
-- Proper meta tags and descriptions
-- Mobile-first responsive design
-- Fast loading times
+## Local build
+- `pnpm run type-check` is the default local gate
+- Full `next build` needs env (at least a placeholder `OPENAI_API_KEY`) for `/api/generate-property-description`; trust the Vercel production build for deploy verification
+- Do not run `vercel --prod` from agents; push `main` and verify the Vercel production deployment for that SHA
 
-## Common Tasks
-
-### Adding New Properties
-1. Use the Property interface from `src/data/sample-properties.ts`
-2. Include proper images with alt text
-3. Add structured data for SEO
-4. Validate all property information
-
-### Creating New Pages
-1. Follow the existing route structure in `src/routes/`
-2. Include proper meta tags
-3. Implement responsive design
-4. Add location-specific content
-
-### Component Development
-1. Use TypeScript interfaces for props
-2. Implement proper error boundaries
-3. Follow accessibility guidelines
-4. Optimize for performance
-
-## Code Style
-- Use camelCase for variables and functions
-- Use PascalCase for components
-- Use kebab-case for file names
-- Use descriptive names for all identifiers
-- Include proper JSDoc comments for complex functions
-
-## Performance Guidelines
-- Optimize images (WebP format preferred)
-- Implement lazy loading
-- Use proper caching strategies
-- Minimize JavaScript bundle size
-- Follow Core Web Vitals guidelines
-
-## Accessibility Requirements
-- Use semantic HTML elements
-- Include proper ARIA labels
-- Ensure keyboard navigation
-- Maintain color contrast ratios
-- Provide alt text for images
+## Weekly ship habits
+- CHANGE NO PHONE NUMBERS; leave `(702) 555-0123` placeholders in unused `src/` / docs for Janet
+- Do not merge/close open PRs unless asked; keep hunks minimal around draft #15 (Calendly intent)
+- Fair Housing: no “family / safe / good schools / luxury / exclusive / established” as selling points in new copy

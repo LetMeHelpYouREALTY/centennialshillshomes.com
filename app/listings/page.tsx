@@ -269,7 +269,7 @@ export default function ListingsPage() {
                 </div>
                 <h3 className="font-bold mb-2">Expert Negotiation</h3>
                 <p className="text-slate-400 text-sm">
-                  $127M+ in closed transactions means proven negotiation skills on your behalf
+                  Licensed since 2008 with proven northwest Las Vegas negotiation and closing coordination
                 </p>
               </div>
               <div className="text-center">

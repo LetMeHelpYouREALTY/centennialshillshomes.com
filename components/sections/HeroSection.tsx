@@ -51,7 +51,7 @@ export default function HeroSection() {
           <span className="text-amber-400">Dr. Jan Duffy, REALTOR®</span>
         </h1>
         <p className="text-lg md:text-xl text-white/90 mb-8 max-w-2xl">
-          Northwest Las Vegas luxury and move-up homes in ZIP codes 89135, 89138, and 89144.
+          Northwest Las Vegas move-up homes in ZIP codes 89131, 89143, and 89149.
           Same-day showings and complimentary market analysis.
         </p>
 

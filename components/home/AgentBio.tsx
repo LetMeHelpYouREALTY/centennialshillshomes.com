@@ -48,9 +48,9 @@ export default function AgentBio() {
         <div className="flex flex-col items-center gap-6 lg:items-end">
           <AgentPortrait size="xl" />
           <div className="rounded-xl bg-terracotta px-5 py-4 shadow-xl">
-            <p className="font-display text-2xl text-ink">{agentStats.volumeClosed}</p>
+            <p className="font-display text-2xl text-ink">Since {agentStats.servingSince}</p>
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink/70">
-              Total sales volume
+              Licensed REALTOR®
             </p>
           </div>
         </div>

@@ -155,7 +155,7 @@ export default function BuyersPage() {
                   transaction—from the first showing to the closing table and beyond.
                 </p>
                 <div className="text-sm text-slate-500">
-                  Licensed since 2008 · 35 years in Las Vegas | $127M+ in Dr. Duffy Group career sales
+                  Licensed since 2008 with Berkshire Hathaway HomeServices Nevada Properties
                 </div>
               </div>
             </div>
@@ -324,7 +324,8 @@ export default function BuyersPage() {
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">Local Expertise</h3>
                 <p className="text-slate-600 text-sm">
-                  Dr. Jan has been licensed since 2008 · 35 years in Las Vegas, with $127M+ in transactions
+                  Dr. Jan has been licensed since 2008 with Berkshire Hathaway HomeServices Nevada
+                  Properties, focused on Centennial Hills and northwest Las Vegas.
                 </p>
               </div>
               <div className="text-center">
@@ -333,7 +334,8 @@ export default function BuyersPage() {
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">Expert Negotiation</h3>
                 <p className="text-slate-600 text-sm">
-                  500+ successful transactions mean proven negotiation skills
+                  Clear offer strategy, inspection planning, and closing coordination for Centennial
+                  Hills buyers.
                 </p>
               </div>
             </div>

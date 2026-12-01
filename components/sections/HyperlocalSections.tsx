@@ -103,7 +103,7 @@ export function HyperlocalFaqSection({
       id="faq"
       eyebrow="Answer Engine Ready"
       title={title}
-      subtitle="Direct answers for buyers and sellers in ZIP codes 89135, 89138, and 89144 — structured for Google and AI search."
+      subtitle="Direct answers for buyers and sellers in ZIP codes 89131, 89143, and 89149 — structured for Google and AI search."
       className="bg-slate-50"
     >
       <SchemaScript schema={generateFAQSchema(faqs)} id={schemaId} />

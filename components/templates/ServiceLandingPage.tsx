@@ -45,7 +45,7 @@ const defaultFaqs: FaqItem[] = [
   {
     question: "How do I get started with this service in Centennial Hills?",
     answer:
-      "Call Dr. Jan Duffy at (702) 903-1952 or request a consultation online. Same-day responses for buyers and sellers in ZIP codes 89135, 89138, and 89144.",
+      "Call Dr. Jan Duffy at (702) 903-1952 or request a consultation online. Same-day responses for buyers and sellers in ZIP codes 89131, 89143, and 89149.",
   },
 ];
 

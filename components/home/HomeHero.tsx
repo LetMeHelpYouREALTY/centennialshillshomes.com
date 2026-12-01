@@ -62,9 +62,9 @@ export default function HomeHero() {
           </span>
         </h1>
         <p className="mt-6 max-w-2xl text-base text-white/90 md:text-xl">
-          Centennial Hills Las Vegas real estate for ZIP codes {siteConfig.zipCodes.join(", ")}.{" "}
-          {agentStats.transactionsClosed}+ closings across
-          Providence, Skye Canyon, and Tule Springs.
+          Centennial Hills Las Vegas real estate for ZIP codes {siteConfig.zipCodes.join(", ")}.
+          Licensed since {agentStats.servingSince} with Berkshire Hathaway HomeServices Nevada
+          Properties — same-day showings and current MLS comps.
         </p>
 
         <form

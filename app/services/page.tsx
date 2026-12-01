@@ -65,7 +65,7 @@ const coreServices = [
     description:
       "Maximize your home's value with professional marketing, accurate pricing, and expert negotiation from Centennial Hills Real Estate—the most trusted name in real estate.",
     highlights: ["World-class marketing", "Accurate pricing", "Global exposure", "Staging guidance"],
-    stats: { label: "Homes Sold", value: "500+" },
+    stats: { label: "Licensed", value: "Since 2008" },
   },
   {
     icon: Star,
@@ -74,7 +74,7 @@ const coreServices = [
     description:
       "Specialized expertise in Las Vegas luxury real estate. The Ridges, MacDonald Highlands, Southern Highlands, and the most prestigious communities in Southern Nevada.",
     highlights: ["Discretion", "Global buyer network", "White-glove service", "Premium marketing"],
-    stats: { label: "Luxury Volume", value: "$45M+" },
+    stats: { label: "Focus", value: "Move-up" },
   },
   {
     icon: Building,
@@ -194,11 +194,11 @@ export default function ServicesPage() {
               </div>
               <div className="flex items-center">
                 <CheckCircle className="h-5 w-5 text-green-500 mr-2" />
-                <span>$127M+ in Team Career Sales</span>
+                <span>BHHS Nevada Properties</span>
               </div>
               <div className="flex items-center">
                 <CheckCircle className="h-5 w-5 text-green-500 mr-2" />
-                <span>500+ Team Sales</span>
+                <span>License S.0197614.LLC</span>
               </div>
             </div>
           </div>
@@ -382,8 +382,8 @@ export default function ServicesPage() {
                 <div className="text-slate-300 text-sm">Serving Las Vegas</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-blue-400 mb-2">$127M+</div>
-                <div className="text-slate-300 text-sm">Team Career Sales</div>
+                <div className="text-3xl font-bold text-blue-400 mb-2">S.0197614.LLC</div>
+                <div className="text-slate-300 text-sm">Nevada license</div>
               </div>
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">5.0★</div>

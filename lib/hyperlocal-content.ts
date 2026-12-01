@@ -9,7 +9,7 @@ const sharedServiceLinks = [
   },
   {
     title: "Market Analysis",
-    description: "Complimentary CMA for 89144, 89138, 89135",
+    description: "Complimentary CMA for 89131, 89143, 89149",
     href: "/market-analysis",
   },
   {
@@ -30,21 +30,21 @@ export const hyperlocalPages: Record<string, HyperlocalPageData> = {
     path: "/realtor-services",
     title: "Centennial Hills Realtor Services",
     description:
-      "Full-service realtor services in Centennial Hills and northwest Las Vegas. Dr. Jan Duffy offers buyer representation, seller marketing, luxury home sales, relocations, and complimentary market analysis in ZIP 89144, 89138, and 89135.",
+      "Full-service realtor services in Centennial Hills and northwest Las Vegas. Dr. Jan Duffy offers buyer representation, seller marketing, move-up home sales, relocations, and complimentary market analysis in ZIP 89131, 89143, and 89149.",
     heroSubtitle:
       "Buyer and seller representation, luxury home sales, relocations, and investment consulting — hyperlocal expertise with Centennial Hills Real Estate.",
     image: siteImages.services.marketAnalysis,
     answerQuestion: "What realtor services does Dr. Jan Duffy offer in Centennial Hills?",
     answerText:
-      "Dr. Jan Duffy provides buyer representation, seller marketing, complimentary market analysis, same-day showings, luxury home sales ($400K–$750K focus), California equity relocations, corporate moves, 55+ community guidance, and investment property consulting in Centennial Hills and northwest Las Vegas ZIP codes 89135, 89138, and 89144.",
+      "Dr. Jan Duffy provides buyer representation, seller marketing, complimentary market analysis, same-day showings, move-up home sales ($400K–$750K focus), California equity relocations, corporate moves, 55+ community guidance, and investment property consulting in Centennial Hills and northwest Las Vegas ZIP codes 89131, 89143, and 89149.",
     answerBullets: [
       "Buyer & seller representation — Centennial Hills Real Estate",
-      "Same-day showings in 89144, 89138, 89135",
+      "Same-day showings in 89131, 89143, 89149",
       "Free market analysis & home valuations",
-      "Luxury, relocation & 55+ specialists",
+      "Relocation and 55+ community guidance",
     ],
     body: [
-      "Centennial Hills buyers and sellers need a REALTOR® who knows northwest Las Vegas block by block — not a generic Las Vegas agent. Dr. Jan Duffy has closed 500+ transactions, with a focus on Centennial Hills, Red Rock Country Club, Summerlin West, and adjacent communities.",
+      "Centennial Hills buyers and sellers need a REALTOR® who knows northwest Las Vegas block by block — not a generic Las Vegas agent. Dr. Jan Duffy has been licensed since 2008 with Berkshire Hathaway HomeServices Nevada Properties, with a focus on Centennial Hills, Red Rock Country Club, Summerlin West, and adjacent communities.",
       "Every service includes Centennial Hills Real Estate marketing, professional photography coordination, negotiation strategy, and access to a global referral network when you relocate in or out of Nevada.",
       "Whether you are deploying California equity, accepting a corporate transfer, downsizing to a 55+ community, or listing a move-up home near Lone Mountain, you get executive-level communication and hyperlocal pricing guidance.",
     ],
@@ -57,7 +57,7 @@ export const hyperlocalPages: Record<string, HyperlocalPageData> = {
       {
         question: "What areas does Dr. Jan Duffy serve?",
         answer:
-          "Primary focus: Centennial Hills (89144), northwest Las Vegas (89138), and Summerlin West / Red Rock corridor (89135), plus Red Rock Country Club, The Ridges, Lone Mountain, and North Las Vegas.",
+          "Primary focus: Centennial Hills (89131, 89143, 89149), plus nearby Summerlin West / Red Rock corridor, Red Rock Country Club, The Ridges, Lone Mountain, and North Las Vegas.",
       },
       {
         question: "Can Dr. Jan Duffy help with California relocations?",
@@ -92,7 +92,7 @@ export const hyperlocalPages: Record<string, HyperlocalPageData> = {
     path: "/centennial-hills-realtor",
     title: "Centennial Hills REALTOR® — Dr. Jan Duffy",
     description:
-      "Dr. Jan Duffy is a Centennial Hills REALTOR® with Centennial Hills Real Estate. . Serving 89144, 89138, and 89135 with 500+ closed transactions.",
+      "Dr. Jan Duffy is a Centennial Hills REALTOR® with Centennial Hills Real Estate. Serving ZIP codes 89131, 89143, and 89149, plus nearby northwest Las Vegas communities.",
     heroSubtitle:
       "Las Vegas REALTOR® focused on Centennial Hills luxury and move-up homes. Licensed, local, and available 8 AM–8 PM daily.",
     image: siteImages.agentHero,

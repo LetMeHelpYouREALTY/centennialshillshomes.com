@@ -4,27 +4,27 @@ import AgentPortrait from "@/components/AgentPortrait";
 const features = [
   {
     icon: Shield,
-    title: "Centennial Hills Real Estate in 89144",
+    title: "Centennial Hills Real Estate",
     description: "Centennial Hills Real Estate brand trust with local northwest Las Vegas expertise.",
   },
   {
     icon: TrendingUp,
-    title: "Centennial Hills 89144 · 89138 · 89135",
-    description: "Hyperlocal knowledge of 89135, 89138, 89144 and adjacent luxury communities.",
+    title: "Centennial Hills 89131 · 89143 · 89149",
+    description: "Hyperlocal knowledge of Centennial Hills ZIPs and nearby northwest Las Vegas communities.",
   },
   {
     icon: Users,
     title: "Las Vegas REALTOR®",
-    description: "Dr. Jan Duffy — recognized results for move-up and luxury buyers and sellers.",
+    description: "Dr. Jan Duffy — clear next steps for move-up buyers and sellers.",
   },
   {
     icon: Award,
-    title: "500+ Transactions",
-    description: "Experience you can verify, with executive-level discretion when it matters.",
+    title: "Licensed since 2008",
+    description: "Berkshire Hathaway HomeServices Nevada Properties — license S.0197614.LLC.",
   },
   {
     icon: Clock,
-    title: "Same-Day Showings in 89144",
+    title: "Same-Day Showings",
     description: "Fast scheduling for qualified buyers, including evenings and weekends.",
   },
   {

@@ -4,7 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, Phone, ChevronDown, Search, Star, Clock } from "lucide-react";
-import { agentInfo, agentStats, gbpReviews, siteConfig } from "@/lib/site-config";
+import { agentInfo, gbpReviews, siteConfig } from "@/lib/site-config";
 import AgentPortrait from "@/components/AgentPortrait";
 import {
   mainNavLinks,

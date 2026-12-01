@@ -25,7 +25,7 @@ interface FAQSectionProps {
 export default function FAQSection({
   faqs = defaultFaqs,
   title = "Centennial Hills Homes for Sale FAQ",
-  subtitle = "Direct answers for buyers and sellers in ZIP codes 89135, 89138, and 89144",
+  subtitle = "Direct answers for buyers and sellers in ZIP codes 89131, 89143, and 89149",
   className = "",
 }: FAQSectionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);

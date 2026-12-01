@@ -91,7 +91,7 @@ export default function HomeValuationPage() {
             </h1>
             <p className="text-xl text-slate-600">
               Get a free, no-obligation home valuation from Dr. Jan Duffy at{" "}
-              <strong>Centennial Hills Real Estate</strong>. Accurate pricing backed by a career licensed since 2008 · 35 years in Las Vegas and $127M+ in closed transactions.
+              <strong>Centennial Hills Real Estate</strong>. Accurate pricing backed by a career licensed since 2008 with Berkshire Hathaway HomeServices Nevada Properties.
             </p>
           </div>
 

@@ -6,9 +6,10 @@ describe("StatsBand", () => {
   it("shows verified credential stats without invented volume figures", () => {
     render(<StatsBand />);
 
-    expect(screen.getByText("500+")).toBeInTheDocument();
+    expect(screen.getByText("Since 2008")).toBeInTheDocument();
     expect(screen.queryByText("Top 1%")).not.toBeInTheDocument();
     expect(screen.getByText("5.0★")).toBeInTheDocument();
     expect(screen.queryByText(/\$638M/i)).not.toBeInTheDocument();
+    expect(screen.queryByText("500+")).not.toBeInTheDocument();
   });
 });
