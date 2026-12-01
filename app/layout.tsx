@@ -4,7 +4,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Script from "next/script";
 import { GeistSans } from "geist/font/sans";
-import { Fraunces } from "next/font/google";
+import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/react";
 import { cn } from "lib/utils";
 import Navbar from "@/components/layouts/Navbar";
@@ -19,10 +19,14 @@ import {
 } from "@/lib/schema";
 import { siteConfig, siteImages, siteImageUrl } from "@/lib/site-config";
 
-const fraunces = Fraunces({
-  subsets: ["latin"],
+const fraunces = localFont({
+  src: "./fonts/fraunces-latin.woff2",
+  weight: "100 900",
+  style: "normal",
   variable: "--font-fraunces",
   display: "swap",
+  adjustFontFallback: false,
+  fallback: ["Fraunces Fallback"],
 });
 
 const title = siteConfig.fullName;
