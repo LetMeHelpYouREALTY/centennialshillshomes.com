@@ -8,6 +8,13 @@ Hyperlocal buyer-angle site for Centennial Hills, Las Vegas (`centennialhillshom
 - Deploy: push to `main` (Vercel project `prj_TLwp1GexGoCXJHUhc0HdMk4WyOrM` owns the custom domain)
 - Ignore legacy Qwik tree under `src/` (not routed). Prefer `app/`, `components/`, `lib/`, `public/`.
 
+## Vercel / Git binding (hard rule)
+- **Never create a new Vercel project** for this domain. The live sites are `centennialhillshomesforsale.com` / `www…` on project **`centennialshillshomes.com`** (`prj_TLwp1GexGoCXJHUhc0HdMk4WyOrM`), GitHub repo **`LetMeHelpYouREALTY/centennialshillshomes.com`**.
+- Repo name ≠ public domain (typo in repo/project name is intentional legacy). Resolve by **custom domain on Vercel**, not by matching the GitHub repo slug.
+- Sibling repo `centennialhillshomesforsale.com` is **not** production. Do not open hyperlocal/env PRs there; do not link a second Vercel project to it.
+- Env vars (`NEXT_PUBLIC_HYPERLOCAL_*`, etc.) go on `prj_TLwp1Gex…` only. CTA phone stays **(702) 903-1952**.
+- Before any `create_project` / `create_git_project` / `vercel link`: `list_projects` + `get_project` and confirm domains. If a domain already maps to a project, improve that project.
+
 ## Geography
 - Primary Centennial Hills ZIPs: **89131, 89143, 89149** (`siteConfig.zipCodes`)
 - Nearby corridor ZIP pages (`/zip-89135|89138|89144-homes-for-sale`) are Summerlin / west-corridor pages — do not label them as Centennial Hills core

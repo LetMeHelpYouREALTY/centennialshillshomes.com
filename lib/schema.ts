@@ -106,12 +106,49 @@ export function generateRealEstateAgentSchema() {
     },
     areaServed: [
       { "@type": "Place", name: "Centennial Hills, Las Vegas, NV" },
+      {
+        "@type": "Place",
+        name: "ZIP 89131",
+        address: {
+          "@type": "PostalAddress",
+          postalCode: "89131",
+          addressLocality: "Las Vegas",
+          addressRegion: "NV",
+          addressCountry: "US",
+        },
+      },
+      {
+        "@type": "Place",
+        name: "ZIP 89143",
+        address: {
+          "@type": "PostalAddress",
+          postalCode: "89143",
+          addressLocality: "Las Vegas",
+          addressRegion: "NV",
+          addressCountry: "US",
+        },
+      },
+      {
+        "@type": "Place",
+        name: "ZIP 89149",
+        address: {
+          "@type": "PostalAddress",
+          postalCode: "89149",
+          addressLocality: "Las Vegas",
+          addressRegion: "NV",
+          addressCountry: "US",
+        },
+      },
       { "@type": "Place", name: "Red Rock Country Club, Las Vegas, NV" },
       { "@type": "Place", name: "The Ridges, Summerlin, NV" },
       { "@type": "Place", name: "Summerlin West, Las Vegas, NV" },
       { "@type": "Place", name: "Lone Mountain, Las Vegas, NV" },
       { "@type": "City", name: "North Las Vegas, NV" },
     ],
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["[data-aeo-answer]", "h1", "#hyperlocal-proof-heading"],
+    },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
@@ -133,7 +170,10 @@ export function generateRealEstateAgentSchema() {
       },
       identifier: agentInfo.license,
     },
-    sameAs: Object.values(socialProfiles),
+    sameAs: [
+      `https://www.google.com/maps?cid=${siteConfig.gbpCid}`,
+      ...Object.values(socialProfiles),
+    ],
     parentOrganization: {
       "@type": "Organization",
       "@id": `${BASE_URL}#parent-organization`,

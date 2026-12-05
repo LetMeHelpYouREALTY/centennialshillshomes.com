@@ -1,5 +1,13 @@
 Centennial Hills Homes for Sale | Dr. Jan Duffy
 
+# Entity map (this domain only)
+- Primary entity: Centennial Hills (NW Las Vegas)
+- GBP name: Centennial Hills Real Estate | Homes by Dr. Jan Duffy
+- GBP NAP: 1490 Center Crossing Rd, Las Vegas, NV 89144 · (702) 903-1952
+- Listing ZIPs (inventory): 89131, 89143, 89149 — confirm street ZIP on every MLS sheet
+- Not Sun City Summerlin (89134 Del Webb) and not a generic valley clone
+- Domain: centennialhillshomesforsale.com (Vercel project centennialshillshomes.com)
+
 Dr. Jan Duffy, REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, helps buyers and sellers in Centennial Hills in northwest Las Vegas. This site covers MLS search, buyer and seller guides, neighborhood pages, market analysis, and ways to reach Dr. Jan Duffy at (702) 903-1952.
 
 https://www.centennialhillshomesforsale.com/
