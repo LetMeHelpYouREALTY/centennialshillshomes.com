@@ -106,9 +106,39 @@ export function generateRealEstateAgentSchema() {
     },
     areaServed: [
       { "@type": "Place", name: "Centennial Hills, Las Vegas, NV" },
-      { "@type": "PostalCode", name: "89131" },
-      { "@type": "PostalCode", name: "89143" },
-      { "@type": "PostalCode", name: "89149" },
+      {
+        "@type": "Place",
+        name: "ZIP 89131",
+        address: {
+          "@type": "PostalAddress",
+          postalCode: "89131",
+          addressLocality: "Las Vegas",
+          addressRegion: "NV",
+          addressCountry: "US",
+        },
+      },
+      {
+        "@type": "Place",
+        name: "ZIP 89143",
+        address: {
+          "@type": "PostalAddress",
+          postalCode: "89143",
+          addressLocality: "Las Vegas",
+          addressRegion: "NV",
+          addressCountry: "US",
+        },
+      },
+      {
+        "@type": "Place",
+        name: "ZIP 89149",
+        address: {
+          "@type": "PostalAddress",
+          postalCode: "89149",
+          addressLocality: "Las Vegas",
+          addressRegion: "NV",
+          addressCountry: "US",
+        },
+      },
       { "@type": "Place", name: "Red Rock Country Club, Las Vegas, NV" },
       { "@type": "Place", name: "The Ridges, Summerlin, NV" },
       { "@type": "Place", name: "Summerlin West, Las Vegas, NV" },
