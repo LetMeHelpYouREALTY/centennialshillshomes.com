@@ -8,6 +8,7 @@ import BuyerConsultStrip from "@/components/calendly/BuyerConsultStrip";
 import WhyChooseUs from "@/components/sections/WhyChooseUs";
 import ReviewsSection from "@/components/sections/ReviewsSection";
 import FAQSection from "@/components/sections/FAQSection";
+import HyperlocalProofSection from "@/components/sections/HyperlocalProof";
 import GoogleMapEmbed from "@/components/maps/GoogleMapEmbed";
 import { LocalBusinessCtaBar } from "@/components/sections/HyperlocalSections";
 import SchemaScript from "@/components/SchemaScript";
@@ -45,6 +46,7 @@ export default function Home() {
       <main>
         <HomeHero />
         <StatsBand />
+        <HyperlocalProofSection />
         <ReviewsSection />
         <NeighborhoodGrid />
         <RealScoutListings />

@@ -1,6 +1,92 @@
 // Site Configuration — Centennial Hills Homes (centennialhillshomesforsale.com)
 // NAP must match Google Business Profile. Agent: Dr. Jan Duffy (never Janet).
 
+type HyperlocalProof = { label: string; detail: string };
+
+type HyperlocalConfig = {
+  primaryEntity: string;
+  primaryZip: string;
+  niche: string;
+  domainPurpose: string;
+  uniqueProofs: HyperlocalProof[];
+};
+
+const defaultHyperlocal: HyperlocalConfig = {
+  primaryEntity: "Centennial Hills",
+  primaryZip: "89144",
+  niche: "Centennial Hills NW Las Vegas real estate",
+  domainPurpose:
+    "Buyer and seller representation in Centennial Hills / NW Las Vegas—not Sun City Summerlin or a generic Las Vegas clone.",
+  uniqueProofs: [
+    {
+      label: "GBP at Center Crossing Rd",
+      detail:
+        "Verified Centennial Hills Real Estate | Homes by Dr. Jan Duffy at 1490 Center Crossing Rd, Las Vegas, NV 89144 (business.google.com n/6083910225692755965).",
+    },
+    {
+      label: "Center Crossing retail loop",
+      detail:
+        "Near Downtown Summerlin / Boca Park retail patterns—not Del Webb Sun City golf or rec campuses.",
+    },
+    {
+      label: "Listing ZIPs vs GBP pin",
+      detail:
+        "GBP pin is 89144; Centennial Hills inventory often lists in 89149/89131/89143—state both deliberately.",
+    },
+    {
+      label: "Centennial Town Center + Park",
+      detail:
+        "Public retail and Centennial Hills Park amenities—not golf-membership clubs.",
+    },
+    {
+      label: "Dr. Jan Duffy on this domain",
+      detail:
+        "Centennial Hills specialist CTA (702) 903-1952; brokerage/license in footer.",
+    },
+  ],
+};
+
+function parseHyperlocalEnvJson(
+  raw: string | undefined,
+): Partial<HyperlocalConfig> | null {
+  if (!raw?.trim()) return null;
+  try {
+    const parsed = JSON.parse(raw) as Partial<HyperlocalConfig>;
+    if (parsed.uniqueProofs && !Array.isArray(parsed.uniqueProofs)) {
+      return { ...parsed, uniqueProofs: undefined };
+    }
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+function resolveHyperlocalConfig(): HyperlocalConfig {
+  const fromJson = parseHyperlocalEnvJson(
+    process.env.NEXT_PUBLIC_HYPERLOCAL_CONFIG,
+  );
+  return {
+    primaryEntity:
+      process.env.NEXT_PUBLIC_HYPERLOCAL_PRIMARY_ENTITY?.trim() ||
+      fromJson?.primaryEntity ||
+      defaultHyperlocal.primaryEntity,
+    primaryZip:
+      process.env.NEXT_PUBLIC_HYPERLOCAL_PRIMARY_ZIP?.trim() ||
+      fromJson?.primaryZip ||
+      defaultHyperlocal.primaryZip,
+    niche:
+      process.env.NEXT_PUBLIC_HYPERLOCAL_NICHE?.trim() ||
+      fromJson?.niche ||
+      defaultHyperlocal.niche,
+    domainPurpose: fromJson?.domainPurpose || defaultHyperlocal.domainPurpose,
+    uniqueProofs: fromJson?.uniqueProofs?.length
+      ? fromJson.uniqueProofs
+      : defaultHyperlocal.uniqueProofs,
+  };
+}
+
+export type { HyperlocalConfig, HyperlocalProof };
+
 export const siteConfig = {
   name: "Centennial Hills Homes",
   fullName: "Centennial Hills Real Estate | Homes by Dr. Jan Duffy",
@@ -10,6 +96,9 @@ export const siteConfig = {
   brandLine: "Homes by Dr. Jan Duffy",
   brandName: "Centennial Hills Real Estate",
   shortName: "Centennial Hills Homes",
+  domain:
+    process.env.NEXT_PUBLIC_SITE_DOMAIN?.trim() ||
+    "centennialhillshomesforsale.com",
   url: "https://www.centennialhillshomesforsale.com",
   description:
     "Centennial Hills homes for sale in Las Vegas NV (89131, 89143, 89149). Dr. Jan Duffy, REALTOR® — 1490 Center Crossing Rd. Call (702) 903-1952.",
@@ -27,11 +116,19 @@ export const siteConfig = {
   googleReviewsUrl:
     "https://www.google.com/maps/search/?api=1&query=1490+Center+Crossing+Rd,+Las+Vegas,+NV+89144",
   hoursLabel: "Daily 8:00 AM – 8:00 PM",
+  gbpCid: "6083910225692755965",
   social: {
     facebook: "https://www.facebook.com/drjanduffy",
     instagram: "https://www.instagram.com/drjanduffy",
     linkedin: "https://www.linkedin.com/in/drjanduffy",
   },
+  /**
+   * Domain-native identity for hyperlocal uniqueness.
+   * Override via Vercel env on project prj_TLwp1GexGoCXJHUhc0HdMk4WyOrM:
+   * NEXT_PUBLIC_HYPERLOCAL_* / NEXT_PUBLIC_HYPERLOCAL_CONFIG.
+   * Proofs must be WRONG on other Duffy domains—do not copy wholesale.
+   */
+  hyperlocal: resolveHyperlocalConfig(),
 };
 
 export const agentInfo = {
