@@ -82,7 +82,7 @@ export default component$(() => {
             <p class="text-gray-600 mb-4">
               Latest market trends and analysis for Northwest Las Vegas
             </p>
-            <a href="/blog/category/market-insights" class="text-blue-600 hover:text-blue-800 font-medium">
+            <a href="/market-reports" class="text-blue-600 hover:text-blue-800 font-medium">
               Read More →
             </a>
           </div>

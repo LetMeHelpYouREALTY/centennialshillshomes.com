@@ -118,7 +118,7 @@ export default component$(() => {
                 <li>Cash flow projections</li>
                 <li>Portfolio building</li>
               </ul>
-              <a href="/investment-buyers" class="btn btn-outline">Learn More</a>
+              <a href="/investment-properties" class="btn btn-outline">Learn More</a>
             </div>
           </div>
         </div>

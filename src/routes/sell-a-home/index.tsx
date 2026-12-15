@@ -52,7 +52,7 @@ export default component$(() => {
                 <li>MLS listing optimization</li>
                 <li>Digital marketing campaigns</li>
               </ul>
-              <a href="/marketing-strategy" class="btn btn-outline">View Marketing Plan</a>
+              <a href="/selling-guide" class="btn btn-outline">Read the Selling Guide</a>
             </div>
 
             <div class="service-card">
@@ -197,14 +197,14 @@ export default component$(() => {
               <HiHomeMini class="resource-icon" />
               <h3>Staging Services</h3>
               <p>Professional staging recommendations and services to maximize your Centennial Hills home's appeal to buyers.</p>
-              <a href="/staging-services" class="btn btn-outline">Learn More</a>
+              <a href="/contact" class="btn btn-outline">Ask About Staging</a>
             </div>
 
             <div class="resource-card">
               <HiStarMini class="resource-icon" />
               <h3>Photography Services</h3>
               <p>High-quality professional photography and virtual tours to showcase your Centennial Hills home's best features.</p>
-              <a href="/photography-services" class="btn btn-outline">View Services</a>
+              <a href="/contact" class="btn btn-outline">Ask About Photos</a>
             </div>
           </div>
         </div>
