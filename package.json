@@ -28,12 +28,7 @@
     "perf": "npm run analyze && npm run lighthouse",
     "vercel:build": "vercel build",
     "vercel:deploy": "vercel deploy --prebuilt",
-    "vercel:prod": "vercel deploy --prod --prebuilt",
-    "cloudflare:dev": "wrangler dev",
-    "cloudflare:deploy": "wrangler deploy",
-    "cloudflare:pages": "npx @cloudflare/next-on-pages",
-    "cloudflare:build": "npm run cloudflare:pages",
-    "build:cloudflare": "npx @cloudflare/next-on-pages"
+    "vercel:prod": "vercel deploy --prod --prebuilt"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.24.0",
@@ -57,8 +52,6 @@
     "sharp": "^0.35.5"
   },
   "devDependencies": {
-    "@cloudflare/next-on-pages": "1.13.15",
-    "@cloudflare/workers-types": "^4.20240806.0",
     "@lhci/cli": "^0.13.0",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
@@ -81,7 +74,6 @@
     "tailwindcss-animate": "^1.0.7",
     "typescript": "5.4.2",
     "vitest": "^4.0.18",
-    "webpack-bundle-analyzer": "^4.10.2",
-    "wrangler": "^3.78.12"
+    "webpack-bundle-analyzer": "^4.10.2"
   }
 }
