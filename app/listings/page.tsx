@@ -77,12 +77,12 @@ const neighborhoods = [
   },
   {
     name: "Henderson",
-    description: "Nevada's second-largest city with parks, trail access, and established streetscapes",
+    description: "Nevada's second-largest city with parks, trail access, and mature streetscapes",
     href: "/neighborhoods/henderson",
   },
   {
     name: "Green Valley",
-    description: "Established Henderson community with mature landscaping and golf courses",
+    description: "Henderson community with mature landscaping and golf courses",
     href: "/neighborhoods/green-valley",
   },
   {
@@ -216,7 +216,7 @@ export default function ListingsPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Each Las Vegas neighborhood offers a unique lifestyle, from the resort-style living 
-              of Summerlin to the established Henderson communities with parks and shopping. Understanding these 
+              of Summerlin to Henderson communities with mature landscaping, parks, and shopping. Understanding these 
               differences is crucial to finding a home that fits your needs. As a local agent licensed since 2008 · 35 years in Las Vegas, Dr. Jan Duffy provides 
               expert guidance on which neighborhoods match your priorities—whether that's schools, 
               commute times, amenities, or investment potential.

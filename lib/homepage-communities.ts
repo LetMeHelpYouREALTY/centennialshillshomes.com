@@ -35,7 +35,7 @@ export const homepageCommunities: HomepageCommunity[] = [
     name: "Tule Springs",
     slug: "tule-springs",
     href: "/neighborhoods/centennial-hills",
-    description: "Established streets bordering the Tule Springs Fossil Beds",
+    description: "Streets with mature landscaping bordering the Tule Springs Fossil Beds",
     image: siteImages.communities.lasVegasLuxury,
     zipHint: "Northwest Las Vegas",
   },

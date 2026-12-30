@@ -258,7 +258,7 @@ export const neighborhoods = [
   {
     name: "Summerlin West",
     slug: "summerlin-west",
-    description: "Established west Summerlin neighborhoods and amenities",
+    description: "West Summerlin neighborhoods and amenities",
     highlights: ["Trails", "Dining", "Move-up homes", "89135"],
     image: siteImages.communities.summerlinWest,
   },
@@ -294,7 +294,7 @@ export const neighborhoods = [
     name: "Green Valley",
     slug: "green-valley",
     description: "Mature Henderson community with parks and shopping",
-    highlights: ["89014", "Golf", "Parks", "Established homes"],
+    highlights: ["89014", "Golf", "Parks", "Mature landscaping"],
     image: siteImages.communities.lasVegasLuxury,
   },
   {

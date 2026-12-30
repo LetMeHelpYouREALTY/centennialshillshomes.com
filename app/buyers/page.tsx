@@ -85,8 +85,8 @@ const buyingSteps = [
 
 const neighborhoods = [
   { name: "Summerlin", href: "/neighborhoods/summerlin-west", description: "Master-planned community with Red Rock views" },
-  { name: "Henderson", href: "/neighborhoods/henderson", description: "Parks, trails, and established streetscapes" },
-  { name: "Green Valley", href: "/neighborhoods/green-valley", description: "Established with mature landscaping" },
+  { name: "Henderson", href: "/neighborhoods/henderson", description: "Parks, trails, and mature streetscapes" },
+  { name: "Green Valley", href: "/neighborhoods/green-valley", description: "Mature landscaping, homes from the late 1980s on" },
   { name: "The Ridges", href: "/neighborhoods/the-ridges", description: "Ultra-luxury guard-gated estates" },
   { name: "North Las Vegas", href: "/neighborhoods/north-las-vegas", description: "Newer construction near Centennial Hills" },
   { name: "Southern Highlands", href: "/neighborhoods/southern-highlands", description: "Golf course community" },
@@ -275,7 +275,7 @@ export default function BuyersPage() {
                 </h3>
                 <p className="text-slate-600 text-sm mb-3">
                   0% state income tax, 40-60% lower home prices. See what your CA equity buys in 
-                  Las Vegas. Dr. Jan specializes in helping California families transition to Nevada.
+                  Las Vegas. Dr. Jan specializes in helping California buyers transition to Nevada.
                 </p>
                 <span className="text-blue-600 font-semibold text-sm">Learn More →</span>
               </Link>
@@ -410,8 +410,8 @@ export default function BuyersPage() {
                   a: "Conditions vary by ZIP and price band. Dr. Jan Duffy pulls current days on market and list-to-sale ratios from the MLS for your criteria. Call (702) 903-1952 for a complimentary consultation.",
                 },
                 {
-                  q: "What are the best neighborhoods for families in Las Vegas?",
-                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities—schools, commute, budget, and lifestyle.",
+                  q: "Which Las Vegas neighborhoods have the most parks and amenities?",
+                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills offer large park and trail systems and community amenities. School assignments depend on the address, so check zoning with CCSD. Dr. Jan can match you with the right neighborhood based on your priorities—commute, budget, floor plan, and amenities.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">

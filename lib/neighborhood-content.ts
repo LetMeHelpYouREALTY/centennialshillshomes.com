@@ -58,7 +58,7 @@ export const neighborhoodPages: Record<string, NeighborhoodPageData> = {
     title: "Summerlin West Homes for Sale",
     description:
       "Homes for sale in Summerlin West near Centennial Hills. Older neighborhoods, top amenities, and expert guidance from Dr. Jan Duffy.",
-    heroSubtitle: "Established west Summerlin neighborhoods with premium amenities",
+    heroSubtitle: "West Summerlin neighborhoods with premium amenities",
     image: siteImages.communities.summerlinWest,
     highlights: ["Trails & parks", "Dining & retail", "Move-up inventory", "West Summerlin access"],
     body: [
@@ -83,7 +83,7 @@ export const neighborhoodPages: Record<string, NeighborhoodPageData> = {
     slug: "north-las-vegas",
     title: "North Las Vegas Homes for Sale",
     description:
-      "Homes for sale in North Las Vegas near Centennial Hills. New construction, family communities, and investor-friendly options with Dr. Jan Duffy.",
+      "Homes for sale in North Las Vegas near Centennial Hills. New construction, master-planned communities, and investor-friendly options with Dr. Jan Duffy.",
     heroSubtitle: "Growing north valley communities adjacent to Centennial Hills",
     image: siteImages.communities.northLasVegas,
     highlights: ["New builds", "Investor interest", "Near 215 corridor", "Adjacent to Centennial Hills"],
