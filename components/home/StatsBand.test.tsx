@@ -8,7 +8,7 @@ describe("StatsBand", () => {
 
     expect(screen.getByText("Since 2008")).toBeInTheDocument();
     expect(screen.queryByText("Top 1%")).not.toBeInTheDocument();
-    expect(screen.getByText("5.0★")).toBeInTheDocument();
+    expect(screen.queryByText("5.0★")).not.toBeInTheDocument();
     expect(screen.queryByText(/\$638M/i)).not.toBeInTheDocument();
     expect(screen.queryByText("500+")).not.toBeInTheDocument();
   });
